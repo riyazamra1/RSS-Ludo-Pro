@@ -1,0 +1,6 @@
+{
+  "name": "RSS LUDO",
+  "description": "Official real-time multiplayer Ludo game for the RSS Telegram Games Hub by Razeen Secure Solution, featuring online matchmaking, private rooms, AI opponents, offline pass-and-play, and centralized RSS COIN (RSC) integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
